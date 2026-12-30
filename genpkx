@@ -1,0 +1,12 @@
+#!/bin/bash
+
+ELF="build/module.elf"
+CFG="config.ini"
+
+modname=$(basename $ELF ".elf")
+OUT="build/$modname.pkex"
+
+echo "Building module $OUT"
+PKXTOOL=$(realpath "build/subprojects/pkxtool/pkex-tool")
+
+$PKXTOOL $ELF $CFG $OUT

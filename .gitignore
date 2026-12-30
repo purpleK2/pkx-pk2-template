@@ -1,0 +1,15 @@
+build
+
+# meson generated subprojects
+subprojects/*.wrap
+!subprojects/kernel.wrap
+!subprojects/pkxtool.wrap
+subprojects/kernel
+subprojects/nanoprintf
+subprojects/freestanding-headers
+subprojects/limine-protocol
+subprojects/libpkex
+subprojects/pkxtool
+
+# clangd cache (probably Zed's fault)
+.cache

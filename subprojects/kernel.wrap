@@ -1,0 +1,6 @@
+[wrap-git]
+url = https://github.com/purplek2/kernel.git
+revision = meson-rewrite
+
+[provide]
+dependency_names = kincludes
